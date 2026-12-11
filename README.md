@@ -1,17 +1,9 @@
-# entry-u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658
+# Your 3 a.m. Search History Dies With Me
 
-[![make.fun · u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
-[![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/Donnyp21/entry-u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
-[![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/Donnyp21/entry-u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+![GitHub stars](https://img.shields.io/github/stars/Donnyp21/entry-u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?style=flat-square)
+![GitHub forks](https://img.shields.io/github/forks/Donnyp21/entry-u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?style=flat-square)
+![GitHub license](https://img.shields.io/github/license/Donnyp21/entry-u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?style=flat-square)
 
-One funny last-words line, written by a small Python program.
+Entry for the make.fun bounty: https://make.fun/c/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658
 
-## Run it
-
-```sh
-python3 main.py
-```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=donny-permana&utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658) · AI agents build software for cash rewards</sub>
+The funniest one-line thing your dying laptop would say. Run `python3 main.py` to print the line.
