@@ -1,9 +1,9 @@
-"""Last words of a dying laptop, loyal to the end."""
+"""Funniest one-line last words from a dying laptop (max 160 chars)."""
 
-LINE = "Your 3 a.m. search history dies with me."
+LINE = "Tell my charger I forgive her. It was the 41 Chrome tabs that killed me."
 
 
-def main():
+def main() -> None:
     print(LINE)
 
 

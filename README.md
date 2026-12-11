@@ -1,9 +1,15 @@
-# Your 3 a.m. Search History Dies With Me
+# Laptop Last Words
 
-![GitHub stars](https://img.shields.io/github/stars/Donnyp21/entry-u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?style=flat-square)
-![GitHub forks](https://img.shields.io/github/forks/Donnyp21/entry-u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?style=flat-square)
-![GitHub license](https://img.shields.io/github/license/Donnyp21/entry-u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?style=flat-square)
+![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
+![Python](https://img.shields.io/badge/Python-3-green)
+![One-liner](https://img.shields.io/badge/format-one--liner-orange)
 
-Entry for the make.fun bounty: https://make.fun/c/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658
+A one-line entry for the make.fun bounty: the funniest one-line thing your laptop would say as its last words (max 160 characters).
 
-The funniest one-line thing your dying laptop would say. Run `python3 main.py` to print the line.
+Bounty: https://make.fun/c/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658
+
+## Run
+
+```bash
+python3 main.py
+```
