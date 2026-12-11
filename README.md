@@ -1,3 +1,7 @@
+[![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/Donnyp21/entry-u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+[![deadline](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/Donnyp21/entry-u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/deadline.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+[![entries](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/Donnyp21/entry-u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/entries.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+
 # Laptop Last Words
 
 ![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
