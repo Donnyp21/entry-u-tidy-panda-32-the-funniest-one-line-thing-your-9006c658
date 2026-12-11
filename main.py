@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "Tell my charger I loved it. Delete the browser history."
+LINE = "Your 3 a.m. search history dies with me."
 
 
 def main():
